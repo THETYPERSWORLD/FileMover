@@ -53,10 +53,6 @@ python -m PyInstaller --noconfirm --clean --windowed --name FileMover `
 
 产物分别是 `out\FileMover.exe` 和 `out_dir\FileMover\FileMover.exe`（文件夹版要连 `_internal\` 整个目录一起拷）。
 
-两个坑，都踩过：
-
-1. `--add-data` 在 Windows 上用 **分号** 分隔源与目标（`"FileMover.ico;."`），写成冒号会当文件名的一部分。
-2. 指定 `--specpath` 后，`--add-data` / `--icon` 里的**相对路径按 spec 所在目录解析**，不是当前目录。所以这两处一律写绝对路径，否则报 `Unable to find ...\build\FileMover.ico`。
 
 ## 目录结构
 
