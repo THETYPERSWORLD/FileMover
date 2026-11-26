@@ -15,7 +15,3 @@ out/
 .venv/
 venv/
 
-# 本地试玩数据与自检脚本（不随仓库发布）
-/TestData/
-/scripts/
-/docs/DESIGN.md
