@@ -1,0 +1,21 @@
+# 运行与测试产生的临时物
+__pycache__/
+*.py[cod]
+debug.log
+_ui_tmp/
+_smoke_tmp/
+
+# 打包产物
+build/
+dist/
+out/
+*.spec
+
+# 虚拟环境
+.venv/
+venv/
+
+# 本地试玩数据与自检脚本（不随仓库发布）
+/TestData/
+/scripts/
+/docs/DESIGN.md
